@@ -32,4 +32,9 @@ LCP meet de rendertijd die nodig is om het grootste element op een pagina volled
 <br>
 Laadtijd: 3.8sec. Dit duurt te lang. Youtube zou dit kunnen verbeteren door niet gebruikte Javascript te beperken, de grootste afbeelding  eerst inladen, niet gebruikte css beperken en de eerste reactietijd van de server verkorten.   
 
+<br>
+
+<img width="949" alt="Schermafbeelding 2023-04-20 om 16 42 00" src="https://user-images.githubusercontent.com/112857444/233433471-8bb508ce-d5fd-4204-80c2-a4a58d195972.png">
+
+
 
