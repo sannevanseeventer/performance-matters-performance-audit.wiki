@@ -14,18 +14,18 @@ De prestatie van Youtube is erg laag. Maarliefst 36%. En dan nog niet te hebben 
 
 ## Largest Contentful Paint (LCP)
 
-**Wat is het?: **
+Wat is het?:
 LCP meet de laadssnelheid van de pagina en laat zien wat en welk element is ingeladen op de pagina in sec. door een handige tijdlijn. Voor de beste gebruiksvriendelijkheid is het het best om te streven naar 2.5s sec of minder.  
 
-**Wat meet het?: **
+Wat meet het?:
 LCP meet de rendertijd die nodig is om het grootste element op een pagina volledig in te laden.
 
-**Hoe kan je het verbeteren?: **
-*  De laadtijd van afbeeldingen / video’s verbeteren
-*  De serverreactietijd verkorten
-*  JavaScript en CSS optimaliseren
+Hoe kan je het verbeteren?:
+-  De laadtijd van afbeeldingen / video’s verbeteren
+- De serverreactietijd verkorten
+-  JavaScript en CSS optimaliseren
 
-**Analyse Youtube: **
+Analyse Youtube:
 Laadtijd: 3.8sec. Dit duurt te lang. Youtube zou dit kunnen verbeteren door niet gebruikte Javascript te beperken, de grootste afbeelding  eerst inladen, niet gebruikte css beperken en de eerste reactietijd van de server verkorten.   
 
 
