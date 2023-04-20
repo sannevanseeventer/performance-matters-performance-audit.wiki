@@ -37,4 +37,31 @@ Laadtijd: 3.8sec. Dit duurt te lang. Youtube zou dit kunnen verbeteren door niet
 <img width="949" alt="Schermafbeelding 2023-04-20 om 16 42 00" src="https://user-images.githubusercontent.com/112857444/233433471-8bb508ce-d5fd-4204-80c2-a4a58d195972.png">
 
 
+## Cumulative Layout Shift (CLS)
+
+<strong>Wat is het?:</strong>
+<br>
+LCP meet de laadssnelheid van de pagina en laat zien wat en welk element is ingeladen op de pagina in sec. door een handige tijdlijn. Voor de beste gebruiksvriendelijkheid is het het best om te streven naar 2.5s sec of minder.  
+
+<strong>Wat meet het?:</strong>
+<br>
+LCP meet de rendertijd die nodig is om het grootste element op een pagina volledig in te laden.
+
+<strong>Hoe kan je het verbeteren?:</strong>
+<br>
+- De laadtijd van afbeeldingen / video’s verbeteren
+- De serverreactietijd verkorten
+- JavaScript en CSS optimaliseren
+
+<strong>Analyse Youtube:</strong>
+<br>
+Laadtijd: 3.8sec. Dit duurt te lang. Youtube zou dit kunnen verbeteren door niet gebruikte Javascript te beperken, de grootste afbeelding  eerst inladen, niet gebruikte css beperken en de eerste reactietijd van de server verkorten.   
+
+<br>
+
+<img width="949" alt="Schermafbeelding 2023-04-20 om 16 42 00" src="https://user-images.githubusercontent.com/112857444/233433471-8bb508ce-d5fd-4204-80c2-a4a58d195972.png">
+
+
+
+
 
