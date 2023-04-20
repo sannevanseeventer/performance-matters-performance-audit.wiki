@@ -41,25 +41,46 @@ Laadtijd: 3.8sec. Dit duurt te lang. Youtube zou dit kunnen verbeteren door niet
 
 <strong>Wat is het?:</strong>
 <br>
-LCP meet de laadssnelheid van de pagina en laat zien wat en welk element is ingeladen op de pagina in sec. door een handige tijdlijn. Voor de beste gebruiksvriendelijkheid is het het best om te streven naar 2.5s sec of minder.  
+CLS is een metric om te zien hoe visueel stabiel de pagina’s op de website zijn. Er wordt hierbij gekeken naar onverwacht verschuivende elementen die de layout van de pagina veranderen.  
 
 <strong>Wat meet het?:</strong>
 <br>
-LCP meet de rendertijd die nodig is om het grootste element op een pagina volledig in te laden.
+Om de lay-outverschuivingsscore te berekenen kijkt de browser naar de grootte van het kijkvenster en de beweging van onstabiele elementen in het kijkvenster tussen twee frames. Twee metingen van die beweging zijn: de impactfractie en de afstandsfractie.
 
 <strong>Hoe kan je het verbeteren?:</strong>
 <br>
-- De laadtijd van afbeeldingen / video’s verbeteren
-- De serverreactietijd verkorten
-- JavaScript en CSS optimaliseren
+- Maak altijd gebruik van ‘size attributes’ voor je afbeeldingen en video’s. De browser weet dan direct hoe groot de ruimte is voor de afbeelding en video en zorgt er dus voor dat elementen niet gaan verspringen.
+- Voeg nooit content toe boven content dat al is ingeladen (behalve na een interactie van de bezoeker/gebruiker).
+- Als je animaties gebruikt, zorg er dan voor dat je de animatie niet veranderd, maar de property van de animatie.
 
 <strong>Analyse Youtube:</strong>
 <br>
-Laadtijd: 3.8sec. Dit duurt te lang. Youtube zou dit kunnen verbeteren door niet gebruikte Javascript te beperken, de grootste afbeelding  eerst inladen, niet gebruikte css beperken en de eerste reactietijd van de server verkorten.   
+Laadtijd: 0s. Dit is top en er is dus geen verbetering nodig. 
+
+
+
+## First Contentful Paint (FCP)
+
+<strong>Wat is het?:</strong>
+<br>
+CLS is een metric om te zien hoe visueel stabiel de pagina’s op de website zijn. Er wordt hierbij gekeken naar onverwacht verschuivende elementen die de layout van de pagina veranderen.  
+
+<strong>Wat meet het?:</strong>
+<br>
+Om de lay-outverschuivingsscore te berekenen kijkt de browser naar de grootte van het kijkvenster en de beweging van onstabiele elementen in het kijkvenster tussen twee frames. Twee metingen van die beweging zijn: de impactfractie en de afstandsfractie.
+
+<strong>Hoe kan je het verbeteren?:</strong>
+<br>
+- Maak altijd gebruik van ‘size attributes’ voor je afbeeldingen en video’s. De browser weet dan direct hoe groot de ruimte is voor de afbeelding en video en zorgt er dus voor dat elementen niet gaan verspringen.
+- Voeg nooit content toe boven content dat al is ingeladen (behalve na een interactie van de bezoeker/gebruiker).
+- Als je animaties gebruikt, zorg er dan voor dat je de animatie niet veranderd, maar de property van de animatie.
+
+<strong>Analyse Youtube:</strong>
+<br>
+Laadtijd: 0s. Dit is top en er is dus geen verbetering nodig. 
 
 <br>
 
-<img width="949" alt="Schermafbeelding 2023-04-20 om 16 42 00" src="https://user-images.githubusercontent.com/112857444/233433471-8bb508ce-d5fd-4204-80c2-a4a58d195972.png">
 
 
 
