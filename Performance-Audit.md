@@ -63,23 +63,22 @@ Laadtijd: 0s. Dit is top en er is dus geen verbetering nodig.
 
 <strong>Wat is het?:</strong>
 <br>
-CLS is een metric om te zien hoe visueel stabiel de pagina’s op de website zijn. Er wordt hierbij gekeken naar onverwacht verschuivende elementen die de layout van de pagina veranderen.  
+FCP lijkt erg op LCP omdat ze allebei meten wanneer de inhoud op een pagina volledig is geladen. Het verschil is dat First Contentful Paint, kijkt naar het eerste element dat geladen is. Voor de beste gebruiksvriendelijkheid is het het best om te streven naar 1.8s sec of minder. 
 
 <strong>Wat meet het?:</strong>
 <br>
-Om de lay-outverschuivingsscore te berekenen kijkt de browser naar de grootte van het kijkvenster en de beweging van onstabiele elementen in het kijkvenster tussen twee frames. Twee metingen van die beweging zijn: de impactfractie en de afstandsfractie.
+FCP meet de rendertijd die nodig is om het eerste element op een pagina volledig in te laden.
 
 <strong>Hoe kan je het verbeteren?:</strong>
 <br>
-- Maak altijd gebruik van ‘size attributes’ voor je afbeeldingen en video’s. De browser weet dan direct hoe groot de ruimte is voor de afbeelding en video en zorgt er dus voor dat elementen niet gaan verspringen.
-- Voeg nooit content toe boven content dat al is ingeladen (behalve na een interactie van de bezoeker/gebruiker).
-- Als je animaties gebruikt, zorg er dan voor dat je de animatie niet veranderd, maar de property van de animatie.
+- Weergave blokkade door CSS omzeilen.
+- Met code kan je ervoor zorgen dat de tekst en het font eerst worden geladen.
+- HTML, CSS en JavaScript bestanden comprimeren. 
 
 <strong>Analyse Youtube:</strong>
 <br>
-Laadtijd: 0s. Dit is top en er is dus geen verbetering nodig. 
+Laadtijd: 2.4s. Dit duurt te lang. Youtube kan dit verbeteren door niet-gebruikte css te beperken, weergaveblokkade te omzeilen en reactietijd van de server te verkorten. 
 
-<br>
 
 
 
