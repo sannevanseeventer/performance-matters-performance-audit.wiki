@@ -121,7 +121,17 @@ TBT meet de totale hoeveelheid tijd dat een pagina is geblokkeerd om te reageren
 <br>
 Laadtijd: 2130ms. Om een goede score te krijgen moet de TBT onder 300ms (300ms is 0,3 seconde) zijn. Boven de 600ms zullen mensen sneller geneigd zijn om van je website af te gaan en is het dus belangrijk om te gaan verbeteren. Youtube moet hier dus aan werken en kan het verbeteren door de bovenstaande opsomming te bekijken en toe te passen. 
 
+Website:
+https://www.youtube.com/
 
+<br>
+
+PageSpeed url:
+https://pagespeed.web.dev/analysis/https-www-youtube-com/urdp6gfe78?form_factor=mobile
+
+<br>
+
+<strong>Rapport van 20 apr 2023 16:41:01<?strong>
 
 
 
