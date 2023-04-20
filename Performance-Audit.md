@@ -23,9 +23,10 @@ LCP meet de laadssnelheid van de pagina en laat zien wat en welk element is inge
 LCP meet de rendertijd die nodig is om het grootste element op een pagina volledig in te laden.
 
 <strong>Hoe kan je het verbeteren?:</strong>
--  De laadtijd van afbeeldingen / video’s verbeteren
+<br>
+- De laadtijd van afbeeldingen / video’s verbeteren
 - De serverreactietijd verkorten
--  JavaScript en CSS optimaliseren
+- JavaScript en CSS optimaliseren
 
 <strong>Analyse Youtube:</strong>
 <br>
