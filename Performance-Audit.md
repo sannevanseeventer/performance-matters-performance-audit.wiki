@@ -79,6 +79,61 @@ FCP meet de rendertijd die nodig is om het eerste element op een pagina volledig
 <br>
 Laadtijd: 2.4s. Dit duurt te lang. Youtube kan dit verbeteren door niet-gebruikte css te beperken, weergaveblokkade te omzeilen en reactietijd van de server te verkorten. 
 
+## Speed Index (SI)
+
+<strong>Wat is het?:</strong>
+<br>
+SI bepaalt de laadtijd van zichtbare delen op de pagina. 
+
+<strong>Wat meet het?:</strong>
+<br>
+SI meet hoe snel inhoud visueel wordt weergegeven bij het laden van de pagina.
+
+<strong>Hoe kan je het verbeteren?:</strong>
+<br>
+- Verminder de uitvoeringstijd van JavaScript
+- Laadt content boven de vouw als eerste.
+- Optimaliseer de code van je website
+- Ga voor de ware grootte van afbeeldingen en comprimeer ze. 
+
+<strong>Analyse Youtube:</strong>
+<br>
+Laadtijd: 6.5s. Dit duurt te lang. Youtube kan dit verbeteren door alle bovenstaande informatie toe te passen, zodat de snelheid binnen de 3.5s blijft. 
+
+
+## Total Blocking Time (TBT)
+
+<strong>Wat is het?:</strong>
+<br>
+TBT meet hoe lang het duurt dat een pagina bij het laden geblokkeerd word, wat inhoud dat een bezoeker op dat moment nog niets kan doen op een webpagina.
+
+<strong>Wat meet het?:</strong>
+<br>
+TBT meet de totale hoeveelheid tijd dat een pagina is geblokkeerd om te reageren op bijvoorbeeld muisklikken etc. 
+
+<strong>Hoe kan je het verbeteren?:</strong>
+<br>
+- Gebruik zo min mogelijk JavaScript.
+- Gebruik zo min mogelijk externe scripts.
+- Verwijder niet gebruikte Google Fonts.
+
+<strong>Analyse Youtube:</strong>
+<br>
+Laadtijd: 2130ms. Om een goede score te krijgen moet de TBT onder 300ms (300ms is 0,3 seconde) zijn. Boven de 600ms zullen mensen sneller geneigd zijn om van je website af te gaan en is het dus belangrijk om te gaan verbeteren. Youtube moet hier dus aan werken en kan het verbeteren door de bovenstaande opsomming te bekijken en toe te passen. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
