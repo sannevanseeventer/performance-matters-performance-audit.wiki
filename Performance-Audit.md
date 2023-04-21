@@ -16,7 +16,7 @@ De prestatie van Youtube is erg laag. Maarliefst 36%. En dan nog niet te hebben 
 
 <strong>Wat is het?:</strong>
 <br>
-LCP meet de laadssnelheid van de pagina en laat zien wat en welk element is ingeladen op de pagina in sec. door een handige tijdlijn. Voor de beste gebruiksvriendelijkheid is het het best om te streven naar 2.5s sec of minder.  
+LCP meet de laadssnelheid van de pagina en laat zien wat wanneer het grootste element is ingeladen op de pagina in sec. door een handige tijdlijn. Voor de beste gebruiksvriendelijkheid is het het best om te streven naar 2.5s sec of minder.  
 
 <strong>Wat meet het?:</strong>
 <br>
